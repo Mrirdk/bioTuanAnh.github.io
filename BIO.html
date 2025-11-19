@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bio — Tuấn Anh</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small extra polish */
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+    .skill-bar { height: 8px; border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-neutral-900 text-neutral-100 antialiased">
+  <main class="min-h-screen flex items-center justify-center p-6">
+    <section class="w-full max-w-3xl bg-gradient-to-br from-neutral-800 to-neutral-900 rounded-2xl p-8 shadow-2xl glass">
+      <header class="flex items-center gap-6">
+        <div class="w-28 h-28 rounded-full overflow-hidden flex-shrink-0 border-2 border-neutral-700">
+          <!-- SVG placeholder avatar -->
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAYACAIAAABn4K39AADwBWNhQlgAAPAFanVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNj..." class="w-full h-full object-cover"/>
+        </div>
+
+        <div class="flex-1">
+          <h1 class="text-2xl font-semibold">Tuấn Anh</h1>
+          <p class="text-sm text-neutral-400 mt-1">Nhà phát triển game &amp; web • Học sinh / Sinh viên • Yêu thích Unity &amp; C#</p>
+          <div class="mt-3 flex gap-2">
+            <a href="#contact" class="px-3 py-1 rounded-md bg-indigo-600 hover:bg-indigo-500 text-white text-sm">Liên hệ</a>
+            <a href="#projects" class="px-3 py-1 rounded-md border border-neutral-700 text-sm">Dự án</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col items-end gap-2">
+          <button id="themeBtn" class="px-3 py-1 rounded-md border border-neutral-700 text-sm">Chủ đề</button>
+          <button id="copyBtn" class="px-3 py-1 rounded-md border border-neutral-700 text-sm">Sao chép email</button>
+        </div>
+      </header>
+
+      <hr class="my-6 border-neutral-800" />
+
+      <article class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="md:col-span-2">
+          <h2 class="text-lg font-medium">Về tôi</h2>
+          <p class="mt-2 text-neutral-300 text-sm leading-relaxed">Xin chào! Tôi là Tuấn Anh — đang học, thích làm game 2D/3D với Unity và viết web nhỏ. Tôi có kinh nghiệm với C#, JavaScript và thích tối ưu hiệu năng, fix bug, làm UI đẹp cho trò chơi. Mục tiêu: xây game indie giáo dục và cải thiện kỹ năng lập trình mỗi ngày.</p>
+
+          <div class="mt-5">
+            <h3 class="text-sm text-neutral-400 uppercase">Kỹ năng</h3>
+            <div class="mt-3 space-y-3">
+              <div>
+                <div class="flex justify-between text-xs text-neutral-400"><span>Unity / C#</span><span>85%</span></div>
+                <div class="w-full bg-neutral-800 rounded-full mt-1 skill-bar"><div class="bg-indigo-500 rounded-full h-full" style="width:85%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs text-neutral-400"><span>HTML / CSS / JS</span><span>70%</span></div>
+                <div class="w-full bg-neutral-800 rounded-full mt-1 skill-bar"><div class="bg-indigo-400 rounded-full h-full" style="width:70%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs text-neutral-400"><span>Thiết kế UI</span><span>60%</span></div>
+                <div class="w-full bg-neutral-800 rounded-full mt-1 skill-bar"><div class="bg-indigo-300 rounded-full h-full" style="width:60%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="projects" class="mt-6">
+            <h3 class="text-sm font-medium">Một vài dự án tiêu biểu</h3>
+            <ul class="mt-3 space-y-2 text-sm text-neutral-300">
+              <li>• Game bắn súng 2D (Unity) — điều khiển AWSD, hệ thống điểm, nhiều level</li>
+              <li>• Ứng dụng đọc sách (Android) — UI đơn giản, lưu tiến độ</li>
+              <li>• Trang BIO (HTML/CSS) — mẫu này bạn đang xem</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="bg-neutral-800 p-4 rounded-xl space-y-4">
+          <div>
+            <h4 class="text-sm font-medium">Thông tin</h4>
+            <p class="text-xs text-neutral-400 mt-1">Email: <span id="emailText">tuananh@example.com</span></p>
+            <p class="text-xs text-neutral-400">Facebook: <a href="https://www.facebook.com/tuann.anhh.455884" target="_blank" class="underline">tuann.anhh.455884</a></p>
+            <p class="text-xs text-neutral-400">Địa chỉ: An Giang, Việt Nam</p>
+          </div>
+
+          <div>
+            <h4 class="text-sm font-medium">Mạng xã hội</h4>
+            <div class="mt-2 flex flex-wrap gap-2">
+              <a href="#" class="px-3 py-1 border rounded-md text-xs">GitHub</a>
+              <a href="#" class="px-3 py-1 border rounded-md text-xs">LinkedIn</a>
+              <a href="#" class="px-3 py-1 border rounded-md text-xs">TikTok</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-sm font-medium">Tải CV"
+      </article>
+
+      <footer id="contact" class="mt-6 text-sm text-neutral-400">
+        <p>Nếu bạn muốn chỉnh nội dung, sửa tên, đổi màu hoặc thêm phần khác, báo mình biết — mình sẽ chỉnh nhanh.</p>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    // Theme toggle (simple)
+    const themeBtn = document.getElementById('themeBtn');
+    themeBtn.addEventListener('click', () => {
+      document.documentElement.classList.toggle('light');
+      if(document.documentElement.classList.contains('light')){
+        document.body.classList.remove('bg-neutral-900');
+        document.body.classList.add('bg-white','text-neutral-900');
+      } else {
+        document.body.classList.add('bg-neutral-900');
+        document.body.classList.remove('bg-white','text-neutral-900');
+      }
+    });
+
+    // Copy email
+    const copyBtn = document.getElementById('copyBtn');
+    const emailText = document.getElementById('emailText').textContent;
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(emailText);
+        copyBtn.textContent = 'Đã sao chép!';
+        setTimeout(()=> copyBtn.textContent = 'Sao chép email', 1500);
+      } catch(e){
+        alert('Không thể sao chép — vui lòng copy thủ công: ' + emailText);
+      }
+    });
+  </script>
+</body>
+</html>
